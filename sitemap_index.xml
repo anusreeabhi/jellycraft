@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="http://localhost/jellycraft/wp-content/plugins/surerank/inc/sitemap/assets/sitemap.css?ver=1.11.2"?>
+<?xml-stylesheet type="text/xsl" href="http://localhost/jellycraft/sitemap-stylesheet.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>http://localhost/jellycraft/archives-sitemap-1.xml</loc>
+    <lastmod>2026-12-23T06:47:09+00:00</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>http://localhost/jellycraft/post-type-elementor_library-sitemap-1.xml</loc>
+    <lastmod>2026-12-23T06:47:11+00:00</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>http://localhost/jellycraft/post-type-page-sitemap-1.xml</loc>
+    <lastmod>2026-12-23T06:47:13+00:00</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>http://localhost/jellycraft/post-type-post-sitemap-1.xml</loc>
+    <lastmod>2026-12-23T06:47:14+00:00</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>http://localhost/jellycraft/post-type-sureforms_form-sitemap-1.xml</loc>
+    <lastmod>2026-12-23T06:47:16+00:00</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>http://localhost/jellycraft/taxonomy-type-category-sitemap-1.xml</loc>
+    <lastmod>2026-12-23T06:47:18+00:00</lastmod>
+  </sitemap>
+</sitemapindex>
